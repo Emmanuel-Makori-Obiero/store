@@ -3,7 +3,7 @@
     "@tailwindcss/cli": "^4.2.4",
     "tailwindcss": "^4.2.4"
   },
-  "name": "store",
+  "name": "tailwind-starter-v4",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
